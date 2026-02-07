@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxe Estates - Luxury Real Estate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-content">
+      <div class="logo">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+          <path d="M16 4L28 12V28H20V20H12V28H4V12L16 4Z" stroke="#C9A55C" stroke-width="2"/>
+        </svg>
+        <span>LUXE ESTATES</span>
+      </div>
+      <div class="nav-links">
+        <a href="#properties">Properties</a>
+        <a href="#featured">Featured</a>
+        <a href="#agents">Agents</a>
+        <button class="btn-schedule">Schedule Viewing</button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-image"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <h1><span class="reveal">Discover Your</span><span class="reveal">Dream Estate</span></h1>
+      <p class="hero-subtitle reveal">Curated luxury properties in the world's most prestigious locations</p>
+      <div class="search-panel reveal">
+        <select><option>Property Type</option><option>Villa</option><option>Penthouse</option><option>Estate</option></select>
+        <select><option>Location</option><option>Beverly Hills</option><option>Malibu</option><option>Manhattan</option></select>
+        <select><option>Price Range</option><option>$1M - $3M</option><option>$3M - $5M</option><option>$5M+</option></select>
+        <button class="btn-search">Search Properties</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="featured">
+    <div class="container">
+      <div class="section-header"><h2>Featured Properties</h2><a href="#" class="view-all">View All →</a></div>
+      <div class="properties-grid">
+        <div class="property-card featured-prop">
+          <div class="property-image" style="background: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.4)), url('data:image/svg+xml,%3Csvg width=&quot;800&quot; height=&quot;600&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;%3E%3Crect width=&quot;800&quot; height=&quot;600&quot; fill=&quot;%23333&quot;/%3E%3Ctext x=&quot;50%&quot; y=&quot;50%&quot; font-family=&quot;Arial&quot; font-size=&quot;24&quot; fill=&quot;%23888&quot; text-anchor=&quot;middle&quot; dy=&quot;.3em&quot;%3EModern Villa%3C/text%3E%3C/svg%3E'); background-size: cover;"><div class="property-badge">Featured</div><button class="btn-favorite">♥</button></div>
+          <div class="property-details">
+            <div class="property-price">$8,750,000</div>
+            <h3>Modern Hillside Villa</h3>
+            <p class="property-location">📍 Beverly Hills, CA</p>
+            <div class="property-features">
+              <span>🛏️ 5 beds</span><span>🛁 6 baths</span><span>📐 6,200 sqft</span>
+            </div>
+            <button class="btn-view">View Details</button>
+          </div>
+        </div>
+        <div class="property-card">
+          <div class="property-image" style="background: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.4)), url('data:image/svg+xml,%3Csvg width=&quot;800&quot; height=&quot;600&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;%3E%3Crect width=&quot;800&quot; height=&quot;600&quot; fill=&quot;%23444&quot;/%3E%3Ctext x=&quot;50%&quot; y=&quot;50%&quot; font-family=&quot;Arial&quot; font-size=&quot;24&quot; fill=&quot;%23999&quot; text-anchor=&quot;middle&quot; dy=&quot;.3em&quot;%3EPenthouse%3C/text%3E%3C/svg%3E'); background-size: cover;"><button class="btn-favorite">♥</button></div>
+          <div class="property-details">
+            <div class="property-price">$12,500,000</div>
+            <h3>Sky Tower Penthouse</h3>
+            <p class="property-location">📍 Manhattan, NY</p>
+            <div class="property-features">
+              <span>🛏️ 4 beds</span><span>🛁 5 baths</span><span>📐 5,800 sqft</span>
+            </div>
+            <button class="btn-view">View Details</button>
+          </div>
+        </div>
+        <div class="property-card">
+          <div class="property-image" style="background: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.4)), url('data:image/svg+xml,%3Csvg width=&quot;800&quot; height=&quot;600&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;%3E%3Crect width=&quot;800&quot; height=&quot;600&quot; fill=&quot;%23555&quot;/%3E%3Ctext x=&quot;50%&quot; y=&quot;50%&quot; font-family=&quot;Arial&quot; font-size=&quot;24&quot; fill=&quot;%23aaa&quot; text-anchor=&quot;middle&quot; dy=&quot;.3em&quot;%3EBeachfront%3C/text%3E%3C/svg%3E'); background-size: cover;"><button class="btn-favorite">♥</button></div>
+          <div class="property-details">
+            <div class="property-price">$15,200,000</div>
+            <h3>Oceanfront Estate</h3>
+            <p class="property-location">📍 Malibu, CA</p>
+            <div class="property-features">
+              <span>🛏️ 6 beds</span><span>🛁 7 baths</span><span>📐 8,500 sqft</span>
+            </div>
+            <button class="btn-view">View Details</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container"><div class="cta-content"><div class="cta-left"><h2>Ready to Find Your Perfect Property?</h2><p>Schedule a private viewing with one of our expert agents</p><button class="btn-cta">Contact an Agent</button></div><div class="cta-stats"><div class="stat"><div class="stat-number">$2.4B</div><div class="stat-label">Properties Sold</div></div><div class="stat"><div class="stat-number">1,247</div><div class="stat-label">Happy Clients</div></div></div></div></div>
+  </section>
+
+  <footer class="footer">
+    <div class="container"><div class="footer-content"><div class="footer-brand"><div class="logo"><svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M16 4L28 12V28H20V20H12V28H4V12L16 4Z" stroke="#C9A55C" stroke-width="2"/></svg><span>LUXE ESTATES</span></div><p>Curating exceptional properties for discerning clientele worldwide.</p></div><div class="footer-links"><div class="footer-col"><h4>Properties</h4><a href="#">Featured</a><a href="#">New Listings</a><a href="#">Sold</a></div><div class="footer-col"><h4>Company</h4><a href="#">About</a><a href="#">Agents</a><a href="#">Contact</a></div><div class="footer-col"><h4>Legal</h4><a href="#">Privacy</a><a href="#">Terms</a></div></div></div><div class="footer-bottom"><p>© 2026 Luxe Estates. All rights reserved.</p></div></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
